@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Profil from "./pages/Profil";
 import Berita from "./pages/Berita";
+import DetailBerita from "./pages/DetailBerita";
 import Galeri from "./pages/Galeri";
 import Kontak from "./pages/Kontak";
 
@@ -18,6 +19,7 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/profil" element={<Profil />} />
             <Route path="/berita" element={<Berita />} />
+            <Route path="/berita/:id" element={<DetailBerita />} />
             <Route path="/galeri" element={<Galeri />} />
             <Route path="/kontak" element={<Kontak />} />
           </Routes>
